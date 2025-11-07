@@ -1,0 +1,22 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Sophia_s_cafe_system
+{
+    class InventorySystem
+    {
+      public int ItemId { get; set; }
+        public string ItemName { get; set; }
+        public string ItemType { get; set; } // "RAW" or "PRODUCT"
+        public decimal CurrentStock { get; set; }
+        public int UnitId { get; set; }
+        public decimal CostPrice { get; set; }
+        public decimal? SellingPrice { get; set; } // Nullable, only for products
+        public int LowStockAlert { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
+    }
+}
